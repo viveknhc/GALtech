@@ -1,0 +1,489 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Encode+Sans:wght@100..900&family=Russo+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.page-width {
+  max-width: 160rem;
+  margin: 0 auto;
+  padding: 0 1.875rem;
+}
+
+body {
+  background-color: rgb(232, 232, 232);
+}
+
+header .content-box {
+  height: 100vh;
+  background-image: url("../images/banner.webp");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  overflow: hidden;
+  border: 1px solid #ff5000;
+  border-radius: 20px;
+  padding: 20px 10px 20px 10px;
+  position: relative;
+}
+header .content-box nav {
+  padding: 30px 0 0 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+header .content-box nav .links {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ff5000;
+  gap: 63px;
+  padding: 10px 22px;
+  border-radius: 30px;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+header .content-box nav .links a {
+  text-decoration: none;
+  font-family: "Russo One", sans-serif;
+  color: #000;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+header .content-box nav .logo {
+  text-align: center;
+}
+header .content-box nav .logo h3 {
+  color: #ff5000;
+  font-size: 40px;
+  font-family: "Montserrat", sans-serif;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+header .content-box nav .btn-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 20px;
+}
+header .content-box nav .btn-wrap button {
+  border: 1px solid #ff5000;
+  border-radius: 40px;
+  background-color: transparent;
+  color: #000;
+  padding: 10px 22px;
+  font-family: "Russo One", sans-serif;
+  font-size: 18px;
+}
+header .content-box nav .btn-wrap a {
+  border: 1px solid #ff5000;
+  border-radius: 60px;
+  background-color: transparent;
+  padding: 0px 0px 0px 22px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+header .content-box nav .btn-wrap a p {
+  font-family: "Russo One", sans-serif;
+  color: #000;
+  font-size: 18px;
+}
+header .content-box nav .btn-wrap a span {
+  border: 1px solid #ff5000;
+  border-radius: 40px;
+  font-family: "Russo One", sans-serif;
+  color: #000;
+  font-size: 18px;
+  padding: 10px 17px;
+}
+header .content-box nav .toggle-btn {
+  display: none;
+}
+header .content-box .ribbon {
+  background-color: #ff5000;
+  text-align: center;
+  padding: 10px 0;
+  border-radius: 20px;
+}
+header .content-box .ribbon p {
+  color: #fff;
+  text-transform: uppercase;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+}
+header .content-box .text-box {
+  position: absolute;
+  bottom: 50px;
+  left: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 36%;
+}
+header .content-box .text-box h1 {
+  color: #ff5000;
+  font-size: 65px;
+  text-transform: uppercase;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 60px;
+}
+header .content-box .text-box p {
+  color: #000;
+  font-size: 16px;
+  font-family: "Montserrat", sans-serif;
+}
+header .content-box .text-box a {
+  padding: 15px 35px;
+  border: 1px solid #ff5000;
+  font-family: "Russo One", sans-serif;
+  font-size: 20px;
+  color: #ff5000;
+  text-decoration: none;
+  width: -moz-fit-content;
+  width: fit-content;
+  text-transform: uppercase;
+  border-radius: 30px;
+}
+
+.category {
+  padding: 50px 0 0 0;
+}
+.category .content-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+}
+.category .content-box .item {
+  overflow: hidden;
+  position: relative;
+  border-radius: 20px;
+}
+.category .content-box .item img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: all 0.3s ease-in-out;
+}
+.category .content-box .item .text-box {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+}
+.category .content-box .item .text-box h3 {
+  font-family: "Bricolage Grotesque", sans-serif;
+  color: #fff;
+  font-size: 60px;
+  font-weight: 800;
+}
+.category .content-box .item .text-box p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 30px;
+  text-transform: uppercase;
+  color: #fff;
+}
+.category .content-box .item:hover img {
+  transform: scale(1.2);
+  transition: all 0.3s ease-in-out;
+}
+
+.text-move {
+  background-color: #fff;
+  padding: 30px 0;
+  margin: 50px 0;
+  overflow: hidden;
+}
+.text-move .content-box {
+  display: flex;
+  flex-shrink: 0;
+  animation: slide-left 20s linear infinite;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+.text-move h3 {
+  font-family: "Bricolage Grotesque", sans-serif;
+  color: #ff5000;
+  font-size: 30px;
+  font-weight: 800;
+}
+.text-move span {
+  height: 10px;
+  width: 10px;
+  background-color: rgb(205, 185, 4);
+  border-radius: 50%;
+}
+
+.products-proven .img-box {
+  text-align: center;
+}
+.products-proven .img-box img {
+  max-width: 100%;
+  height: auto;
+}
+.products-proven .content-box {
+  text-align: center;
+  width: 48%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+.products-proven .content-box h2 {
+  color: #ff5000;
+  font-size: 65px;
+  text-transform: uppercase;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 60px;
+}
+.products-proven .content-box p {
+  color: #000;
+  font-size: 16px;
+  font-family: "Montserrat", sans-serif;
+}
+.products-proven .content-box a {
+  padding: 15px 35px;
+  border: 1px solid #ff5000;
+  font-family: "Russo One", sans-serif;
+  font-size: 20px;
+  color: #ff5000;
+  text-decoration: none;
+  width: -moz-fit-content;
+  width: fit-content;
+  text-transform: uppercase;
+  border-radius: 30px;
+}
+
+@keyframes slide-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+.trending {
+  padding: 50px 0 0 0;
+}
+.trending .card {
+  display: flex;
+  gap: 30px;
+}
+.trending .card .left {
+  height: 100%;
+}
+.trending .card .left img {
+  border-radius: 60px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+.trending .card .right {
+  height: 100%;
+  background-color: #fff;
+  border-radius: 60px;
+  padding: 40px;
+}
+.trending .card .right img {
+  border-radius: 60px 60px 0 0;
+}
+.trending .card .right .product-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.trending .card .right .product-details h4 {
+  font-family: "Bricolage Grotesque", sans-serif;
+  color: #000;
+  font-size: 22px;
+  font-weight: 800;
+}
+.trending .card .right .product-details h6 {
+  font-family: "Montserrat", sans-serif;
+  color: #000;
+  font-size: 16px;
+  font-weight: 400;
+}
+.trending .card .right .product-details p {
+  font-family: "Montserrat", sans-serif;
+  color: #000;
+  font-size: 16px;
+  font-weight: 600;
+}
+.trending .card .right button {
+  text-decoration: none;
+  font-family: "Russo One", sans-serif;
+  color: #ff5000;
+  font-size: 16px;
+  text-transform: uppercase;
+  border: 1px solid #ff5000;
+  background-color: #fff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+
+@media screen and (max-width: 999px) {
+  header {
+    padding: 20px;
+  }
+  .category .content-box {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .category .content-box {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+@media screen and (max-width: 768px) {
+  .page-width {
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  header {
+    padding: 20px 0 0 0;
+  }
+  header .content-box .ribbon p {
+    font-size: 12px;
+    font-weight: 600;
+  }
+  header .content-box nav {
+    padding: 22px 0 0 0;
+    grid-template-columns: 1fr 1fr;
+  }
+  header .content-box nav .links {
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+    padding: 17px 22px;
+    display: none;
+    grid-column: 1/3;
+    margin: 20px 0 0 0;
+    background-color: #fff;
+  }
+  header .content-box nav .toggle-btn {
+    display: block;
+    grid-column: 1/1;
+    grid-row: 1/1;
+    background-color: #fff;
+    border: none;
+    text-align: start;
+    cursor: pointer;
+    width: -moz-fit-content;
+    width: fit-content;
+  }
+  header .content-box nav .toggle-btn img {
+    height: 30px;
+    width: 30px;
+  }
+  header .content-box nav .logo {
+    grid-column: 2/3;
+    grid-row: 1/1;
+    text-align: end;
+  }
+  header .content-box nav .logo h3 {
+    font-size: 25px;
+  }
+  header .content-box nav .btn-wrap {
+    grid-column: 1/3;
+    grid-row: 2/2;
+    justify-content: center;
+  }
+  header .content-box nav .btn-wrap button {
+    padding: 4px 13px;
+    font-size: 13px;
+    font-weight: 300;
+  }
+  header .content-box nav .btn-wrap a {
+    padding: 0 0 0 13px;
+  }
+  header .content-box nav .btn-wrap a p {
+    font-size: 13px;
+    font-weight: 300;
+  }
+  header .content-box nav .btn-wrap a span {
+    font-size: 13px;
+    font-weight: 300;
+    padding: 4px 8px;
+  }
+  header .content-box .text-box {
+    width: auto;
+    gap: 15px;
+  }
+  header .content-box .text-box h1 {
+    color: #ff5000;
+    font-size: 42px;
+    text-transform: uppercase;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 41px;
+  }
+  header .content-box .text-box p {
+    font-size: 14px;
+  }
+  header .content-box .text-box a {
+    padding: 10px 22px;
+    font-size: 15px;
+  }
+  .category .content-box {
+    grid-template-columns: 1fr;
+  }
+  .category .content-box .item .text-box p {
+    font-size: 20px;
+  }
+  .category .content-box .item .text-box h3 {
+    font-size: 45px;
+  }
+  .text-move {
+    padding: 8px 0;
+  }
+  .text-move .content-box {
+    gap: 2px;
+  }
+  .text-move h3 {
+    font-size: 20px;
+    white-space: nowrap;
+  }
+  .products-proven .img-box {
+    text-align: center;
+  }
+  .products-proven .img-box img {
+    max-width: 100%;
+    height: auto;
+  }
+  .products-proven .content-box {
+    text-align: center;
+    width: 98%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  .products-proven .content-box h2 {
+    color: #ff5000;
+    font-size: 42px;
+    text-transform: uppercase;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 41px;
+  }
+  .products-proven .content-box p {
+    font-size: 14px;
+  }
+  .products-proven .content-box a {
+    padding: 10px 22px;
+    font-size: 15px;
+  }
+}/*# sourceMappingURL=style.css.map */
